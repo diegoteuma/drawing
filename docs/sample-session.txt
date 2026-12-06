@@ -1,0 +1,45 @@
+enter command: Create a canvas first, for example: C 20 4
+enter command: ----------------------
+|                    |
+|                    |
+|                    |
+|                    |
+----------------------
+enter command: ----------------------
+|                    |
+|xxxxxx              |
+|                    |
+|                    |
+----------------------
+enter command: ----------------------
+|                    |
+|xxxxxx              |
+|     x              |
+|     x              |
+----------------------
+enter command: ----------------------
+|             xxxxx  |
+|xxxxxx       x   x  |
+|     x       xxxxx  |
+|     x              |
+----------------------
+enter command: ----------------------
+|oooooooooooooxxxxxoo|
+|xxxxxxooooooox   xoo|
+|     xoooooooxxxxxoo|
+|     xoooooooooooooo|
+----------------------
+enter command: ----------------------
+|oooooooooooooxxxxxoo|
+|xxxxxxooooooox   xoo|
+|zzzzzxoooooooxxxxxoo|
+|zzzzzxoooooooooooooo|
+----------------------
+enter command: ----------------------
+|oooooooooooooxxxxxoo|
+|xxxxxxooooooox...xoo|
+|zzzzzxoooooooxxxxxoo|
+|zzzzzxoooooooooooooo|
+----------------------
+enter command: Unknown command 'Z'. Available commands: C, L, R, B, Q
+enter command: 
